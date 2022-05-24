@@ -1,3 +1,9 @@
+
+![1 1582](https://user-images.githubusercontent.com/105717949/170076242-f142aa09-9f07-44d5-bc3d-efcc80fbf752.png)
+![1 1583](https://user-images.githubusercontent.com/105717949/170076246-2c20eac5-63ec-4b3c-ba2c-1f800952c868.png)
+![1 1584](https://user-images.githubusercontent.com/105717949/170076249-f5a36156-5535-4c00-87d3-1d6b799033db.png)
+![1 1585](https://user-images.githubusercontent.com/105717949/170076253-0906d1e9-7cf2-4ebf-96e3-6dc962b8c594.png)
+![1 1586](https://user-images.githubusercontent.com/105717949/170076258-142a9ebe-3a56-4cdc-88f4-e4348c31699d.png)
 Paluni LoRa Ground Station Specification 
 
 
